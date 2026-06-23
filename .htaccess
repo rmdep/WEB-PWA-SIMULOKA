@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteBase /simuloka/backend/
+RewriteRule ^api/?(.*)$ index.php [QSA,L]

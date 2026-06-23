@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - SIMULOKA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login">
+  <main class="auth-page">
+    <section class="auth-shell">
+      <div class="auth-hero">
+        <h1>Login Siswa</h1>
+        <p>Masuk dulu sebelum akses dashboard.</p>
+      </div>
+      <form id="login-form" class="auth-card">
+        <label>Email<input id="login-email" type="email" required></label>
+        <label>Password<input id="login-password" type="password" required></label>
+        <button type="submit">Masuk</button>
+        <p id="note"></p>
+        <a href="register.html">Belum punya akun? Register</a>
+      </form>
+    </section>
+  </main>
+  <script src="app.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
